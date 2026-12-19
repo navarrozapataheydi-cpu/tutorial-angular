@@ -37,7 +37,7 @@ ng serve -o</code></pre>
 <pre><code>ng generate component componentes/saludo</code></pre>
 
 <p>
-  Dentro del archivo lógico (<code>saludo.ts</code>) definimos una propiedad, y en la vista (<code>saludo.html</code>) la mostramos dinámicamente usando doble llave (<strong>interpolación</strong>):
+  Dentro del archivo lógico (<code>saludo.ts</code>) definimos una propiedad, y en la vista (<code>saludo.html</code>) la mostramos dinámicamente usando la sintaxis de <strong>interpolación</strong> (doble llave):
 </p>
 
 <pre><code>// Archivo: saludo.ts (Lógica del componente)
@@ -46,7 +46,7 @@ export class Saludo &#123;
 &#125;
 
 &lt;!-- Archivo: saludo.html (Plantilla visual) --&gt;
-&lt;h1&gt;&#123;&#123; mensaje &#125;&#125;&lt;/h1&gt;</code></pre>
+&lt;h1&gt;[interpolación: mensaje]&lt;/h1&gt;</code></pre>
 
 <!-- Botones de navegación entre secciones -->
 <div style="margin-top: 2rem; display: flex; justify-content: space-between;">
