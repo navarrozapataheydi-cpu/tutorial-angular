@@ -1,0 +1,55 @@
+<!-- Título principal de la tercera sección del tutorial -->
+<h2>3. Primeros Pasos y Utilización del Framework</h2>
+
+<p>
+  Una vez configurado nuestro entorno de desarrollo, podemos generar la estructura completa de una aplicación Angular en segundos utilizando el asistente interactivo de Angular CLI.
+</p>
+
+<!-- Creación del proyecto base -->
+<h3>Paso 1: Crear un proyecto nuevo</h3>
+<p>Nos ubicamos en la carpeta deseada desde la terminal y ejecutamos el comando de creación:</p>
+
+<pre><code>ng new mi-primera-app</code></pre>
+
+<p>Durante el proceso, el asistente solicita configurar dos parámetros principales:</p>
+<ul>
+  <li><strong>Formato de hojas de estilo:</strong> Seleccionamos <code>CSS</code> estándar.</li>
+  <li><strong>Server-Side Rendering (SSR):</strong> Indicamos <code>No</code> para generar una aplicación cliente pura (SPA), ideal para despliegues estáticos como GitHub Pages.</li>
+</ul>
+
+<!-- Arranque del servidor de desarrollo -->
+<h3>Paso 2: Levantar el servidor de desarrollo ("Hola Mundo")</h3>
+<p>Entramos en la carpeta recién creada y ejecutamos el servidor local con apertura automática en el navegador:</p>
+
+<pre><code>cd mi-primera-app
+ng serve -o</code></pre>
+
+<p>
+  Angular compilará el proyecto y abrirá <code>http://localhost:4200</code>. Gracias al modo de observación (<em>Watch Mode</em>), cada vez que guardemos un cambio en el código, la página se recargará automáticamente.
+</p>
+
+<!-- Ejemplo de código de un componente básico -->
+<h3>Paso 3: Creación de componentes y uso de Interpolación</h3>
+<p>
+  Para construir una aplicación estructurada dividimos la interfaz en <strong>componentes</strong> reutilizables mediante el comando:
+</p>
+
+<pre><code>ng generate component componentes/saludo</code></pre>
+
+<p>
+  Dentro del archivo lógico (<code>saludo.ts</code>) definimos una propiedad, y en la vista (<code>saludo.html</code>) la mostramos dinámicamente usando doble llave (<strong>interpolación</strong>):
+</p>
+
+<pre><code>// Archivo: saludo.ts (Lógica del componente)
+export class Saludo &#123;
+  mensaje: string = '¡Hola Mundo desde Angular!';
+&#125;
+
+&lt;!-- Archivo: saludo.html (Plantilla visual) --&gt;
+&lt;h1&gt;&#123;&#123; mensaje &#125;&#125;&lt;/h1&gt;</code></pre>
+
+<!-- Botones de navegación entre secciones -->
+<div style="margin-top: 2rem; display: flex; justify-content: space-between;">
+  <a routerLink="/instalacion" class="btn-demo" style="background-color: #475569; text-decoration: none;">← Anterior: 2. Instalación</a>
+  <a routerLink="/funcionamiento" class="btn-demo" style="text-decoration: none;">Siguiente: 4. Funcionamiento →</a>
+</div>

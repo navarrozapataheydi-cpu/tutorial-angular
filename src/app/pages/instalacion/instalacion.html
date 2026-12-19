@@ -1,0 +1,44 @@
+<!-- Título principal de la segunda sección del tutorial -->
+<h2>2. Instalación y Configuración del Entorno (Setup)</h2>
+
+<p>
+  Para desarrollar aplicaciones con Angular necesitamos preparar nuestro equipo con el entorno de ejecución de JavaScript y la herramienta oficial de línea de comandos del framework.
+</p>
+
+<!-- Paso 1: Node.js y npm -->
+<h3>Paso 1: Instalar Node.js y npm</h3>
+<p>
+  Angular requiere <strong>Node.js</strong> (en su versión LTS recomendada, igual o superior a v18.19 / v20 / v22) para compilar el código TypeScript y ejecutar el servidor de desarrollo local. Al instalar Node.js desde su web oficial (<code>nodejs.org</code>), se instala automáticamente <strong>npm</strong> (<em>Node Package Manager</em>), el gestor de paquetes que descarga las librerías necesarias.
+</p>
+<p>Para verificar que ambos quedaron correctamente instalados en las variables de entorno del sistema, abrimos la terminal y ejecutamos:</p>
+
+<pre><code>node -v
+npm -v</code></pre>
+
+<!-- Paso 2: Instalación global de Angular CLI -->
+<h3>Paso 2: Instalar Angular CLI</h3>
+<p>
+  <strong>Angular CLI</strong> (<em>Command Line Interface</em>) es la herramienta oficial que permite crear proyectos, generar componentes, compilar y desplegar aplicaciones desde la consola mediante el comando <code>ng</code>. Para instalarlo de forma global en todo el sistema ejecutamos:
+</p>
+
+<pre><code>npm install -g @angular/cli</code></pre>
+
+<p>Comprobamos la versión instalada y que la ruta global está activa con:</p>
+
+<pre><code>ng version</code></pre>
+
+<!-- Paso 3: Herramientas adicionales y aclaración de arquitectura -->
+<h3>Paso 3: Control de versiones, rutas y base de datos</h3>
+<div class="caja-info">
+  <ul>
+    <li><strong>Git y GitHub:</strong> Se recomienda instalar <code>Git</code> para gestionar el control de versiones y publicar posteriormente la aplicación compilada en <strong>GitHub Pages</strong>.</li>
+    <li><strong>Rutas y variables de entorno:</strong> Los instaladores de Node.js y Git configuran automáticamente la variable <code>PATH</code> del sistema operativo para reconocer los comandos <code>node</code>, <code>npm</code>, <code>ng</code> y <code>git</code> desde cualquier carpeta.</li>
+    <li><strong>¿Requiere base de datos?</strong> <strong>No.</strong> Al tratarse de un framework exclusivamente <em>Frontend</em> que se ejecuta en el navegador del cliente, Angular no necesita instalar motores de bases de datos (como MySQL o MongoDB) para funcionar; los datos pueden gestionarse en memoria o consumirse desde APIs externas o archivos JSON.</li>
+  </ul>
+</div>
+
+<!-- Botones de navegación entre secciones -->
+<div style="margin-top: 2rem; display: flex; justify-content: space-between;">
+  <a routerLink="/justificacion" class="btn-demo" style="background-color: #475569; text-decoration: none;">← Anterior: 1. Justificación</a>
+  <a routerLink="/primeros-pasos" class="btn-demo" style="text-decoration: none;">Siguiente: 3. Primeros Pasos →</a>
+</div>

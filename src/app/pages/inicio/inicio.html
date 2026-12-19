@@ -1,0 +1,42 @@
+<!-- Título principal y descripción introductoria del tutorial -->
+<h2>Bienvenido al Tutorial Interactivo de Angular</h2>
+<p>
+  Esta aplicación web ha sido desarrollada íntegramente utilizando <strong>Angular</strong> con el objetivo de servir simultáneamente como guía de aprendizaje paso a paso y como aplicación de demostración práctica (<em>Single Page Application</em>).
+</p>
+
+<!-- Índice resumen de las secciones del sitio -->
+<div class="caja-info">
+  <strong>¿Qué aprenderás en este recorrido?</strong>
+  <ul>
+    <li><strong>1. Justificación:</strong> Por qué elegir Angular, arquitectura SPA y uso de TypeScript.</li>
+    <li><strong>2. Instalación:</strong> Configuración del entorno (Node.js, npm y Angular CLI).</li>
+    <li><strong>3. Primeros Pasos:</strong> Creación de un proyecto desde cero y ejecución de "Hola Mundo".</li>
+    <li><strong>4. Funcionamiento interno:</strong> Estructura de archivos, componentes, directivas y enrutamiento.</li>
+    <li><strong>5. Conclusiones:</strong> Valoración técnica y comparativa frente a otros frameworks.</li>
+  </ul>
+</div>
+
+<!-- Sección interactiva que demuestra la reactividad de Angular en tiempo real -->
+<h3>Demostración interactiva en vivo (Data Binding y Eventos)</h3>
+<p>Prueba cómo Angular actualiza la interfaz al instante sin recargar la página:</p>
+
+<div style="background: #f8fafc; padding: 1.5rem; border-radius: 8px; border: 1px solid #cbd5e1;">
+  <!-- Ejemplo 1: Enlace bidireccional de datos con [(ngModel)] -->
+  <p><strong>1. Two-Way Data Binding (<code>[(ngModel)]</code>):</strong></p>
+  <label>Escribe tu nombre: </label>
+  <input type="text" [(ngModel)]="nombreUsuario" style="padding: 0.4rem; border-radius: 4px; border: 1px solid #94a3b8;">
+  <p>¡Hola, <strong>{{ nombreUsuario }}</strong>! Bienvenido/a al desarrollo frontend.</p>
+
+  <hr style="margin: 1.2rem 0; border: 0; border-top: 1px solid #e2e8f0;">
+
+  <!-- Ejemplo 2: Captura de eventos de clic con (click) -->
+  <p><strong>2. Event Binding (<code>(click)</code>):</strong></p>
+  <p>Contador de clics actual: <strong>{{ contador }}</strong></p>
+  <button class="btn-demo" (click)="incrementar()">Sumar +1</button>
+  <button class="btn-demo" style="background-color: #475569;" (click)="reiniciar()">Reiniciar</button>
+</div>
+
+<!-- Botón de navegación directa hacia el primer tema del tutorial -->
+<div style="margin-top: 2rem; text-align: right;">
+  <a routerLink="/justificacion" class="btn-demo" style="text-decoration: none;">Comenzar: 1. Justificación →</a>
+</div>

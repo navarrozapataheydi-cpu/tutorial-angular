@@ -1,0 +1,59 @@
+<!-- Título principal de la cuarta sección del tutorial -->
+<h2>4. Funcionamiento Interno del Framework</h2>
+
+<p>
+  Comprender la estructura de directorios y el ciclo de vida de los archivos permite aprovechar toda la potencia modular de Angular.
+</p>
+
+<!-- Tabla explicativa de los archivos principales del proyecto -->
+<h3>Estructura de archivos del proyecto</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Archivo / Carpeta</th>
+      <th>Función principal dentro del proyecto</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>package.json</code></td>
+      <td>Lista todas las dependencias y librerías instaladas (como <code>@angular/core</code> o <code>@angular/router</code>) y los scripts de ejecución.</td>
+    </tr>
+    <tr>
+      <td><code>angular.json</code></td>
+      <td>Archivo maestro de configuración del espacio de trabajo: define rutas de compilación, estilos globales y opciones de despliegue.</td>
+    </tr>
+    <tr>
+      <td><code>src/index.html</code></td>
+      <td>Única página HTML real de la aplicación. Contiene la etiqueta raíz <code>&lt;app-root&gt;&lt;/app-root&gt;</code> donde se inyecta toda la interfaz.</td>
+    </tr>
+    <tr>
+      <td><code>src/app/app.routes.ts</code></td>
+      <td>Define el mapa de rutas URL y asocia cada dirección con su respectivo componente sin recargar el navegador.</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Anatomía de un componente Angular -->
+<h3>¿Cómo se divide y actúa un componente?</h3>
+<p>
+  Cada bloque visual de Angular (un menú, una tarjeta o una página completa) es un <strong>componente</strong> compuesto por cuatro archivos especializados:
+</p>
+<ul>
+  <li><strong>Archivo lógico (<code>.ts</code>):</strong> Contiene la clase TypeScript con el decorador <code>&#64;Component</code>, las variables de estado y los métodos que responden a las acciones del usuario.</li>
+  <li><strong>Plantilla visual (<code>.html</code>):</strong> Define la estructura HTML que se renderiza en pantalla.</li>
+  <li><strong>Hoja de estilos (<code>.css</code>):</strong> Estilos exclusivos de ese componente que no interfieren con el resto de la aplicación.</li>
+  <li><strong>Pruebas unitarias (<code>.spec.ts</code>):</strong> Archivo preparado para ejecutar pruebas automatizadas sobre el componente.</li>
+</ul>
+
+<!-- Cómo se referencian componentes entre sí -->
+<h3>Cómo se referencian los componentes</h3>
+<p>
+  Todo componente define un <strong>selector</strong> (por ejemplo, <code>selector: 'app-inicio'</code>). Para insertar un componente dentro de otro, basta con importarlo en el arreglo <code>imports</code> del componente padre y escribir su etiqueta HTML personalizada (<code>&lt;app-inicio&gt;&lt;/app-inicio&gt;</code>), o bien cargarlo dinámicamente mediante la etiqueta <code>&lt;router-outlet /&gt;</code>.
+</p>
+
+<!-- Botones de navegación entre secciones -->
+<div style="margin-top: 2rem; display: flex; justify-content: space-between;">
+  <a routerLink="/primeros-pasos" class="btn-demo" style="background-color: #475569; text-decoration: none;">← Anterior: 3. Primeros Pasos</a>
+  <a routerLink="/conclusiones" class="btn-demo" style="text-decoration: none;">Siguiente: 5. Conclusiones →</a>
+</div>
