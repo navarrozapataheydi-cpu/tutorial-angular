@@ -52,14 +52,12 @@
   Todo componente define un <strong>selector</strong> (por ejemplo, <code>selector: 'app-inicio'</code>). Para insertar un componente dentro de otro, basta con importarlo en el arreglo <code>imports</code> del componente padre y escribir su etiqueta HTML personalizada (<code>&lt;app-inicio&gt;&lt;/app-inicio&gt;</code>), o bien cargarlo dinámicamente mediante la etiqueta <code>&lt;router-outlet /&gt;</code>.
 </p>
 
-<h3>Control de flujo en plantillas (&#64;if y &#64;for)</h3>
-<p>Angular permite mostrar u ocultar elementos y recorrer listas directamente en el HTML:</p>
-<pre><code>&#64;if (usuarioActivo) &#123;
-  &lt;p&gt;Sesión iniciada correctamente&lt;/p&gt;
-&#125;
+<h3>Estructura de un módulo o componente independiente</h3>
+<p>Desde Angular 17 en adelante, cada vista funciona como un componente autónomo mediante la propiedad <code>standalone: true</code>:</p>
+<pre><code>import &#123; Component &#125; from '@angular/core';
 
-&#64;for (tema of temas; track tema) &#123;
-  &lt;li&gt;&#123;&#123; tema &#125;&#125;&lt;/li&gt;
+export class FuncionamientoComponent &#123;
+  titulo = 'Arquitectura Angular';
 &#125;</code></pre>
 
 <!-- Botones de navegación entre secciones -->
