@@ -52,15 +52,15 @@
   Todo componente define un <strong>selector</strong> (por ejemplo, <code>selector: 'app-inicio'</code>). Para insertar un componente dentro de otro, basta con importarlo en el arreglo <code>imports</code> del componente padre y escribir su etiqueta HTML personalizada (<code>&lt;app-inicio&gt;&lt;/app-inicio&gt;</code>), o bien cargarlo dinámicamente mediante la etiqueta <code>&lt;router-outlet /&gt;</code>.
 </p>
 
- <h3>Control de flujo en plantillas (@if y @for)</h3>
+<h3>Control de flujo en plantillas (&#64;if y &#64;for)</h3>
 <p>Angular permite mostrar u ocultar elementos y recorrer listas directamente en el HTML:</p>
-<pre><code>@if (usuarioActivo) {
+<pre><code>&#64;if (usuarioActivo) &#123;
   &lt;p&gt;Sesión iniciada correctamente&lt;/p&gt;
-}
+&#125;
 
-@for (tema of temas; track tema) {
+&#64;for (tema of temas; track tema) &#123;
   &lt;li&gt;&#123;&#123; tema &#125;&#125;&lt;/li&gt;
-}</code></pre>
+&#125;</code></pre>
 
 <!-- Botones de navegación entre secciones -->
 <div style="margin-top: 2rem; display: flex; justify-content: space-between;">
